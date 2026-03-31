@@ -1,0 +1,104 @@
+body{
+    font-size: 15px;
+    display:grid;
+    place-items:center;
+    background-color: rgb(232, 229, 229);
+    font-family: Arial, Helvetica, sans-serif;
+}
+.menu {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    background-color: #fff;
+    border: 1px solid #c0c0c0;
+    display: flex; 
+    width: 100%;
+}
+
+.menu > li {
+    position: relative;
+    border-right: 1px solid #c0c0c0;
+}
+
+
+
+
+.menu li a {
+    color: #333;
+    text-decoration: none;
+    padding: 10px 20px; 
+    display: block;
+    transition: 0.3s; 
+}
+
+.menu li a:hover {
+    background: #333;
+    color: #fff;
+}
+
+
+.menu li ul {
+    position: absolute;
+    top: 100%; 
+    left: 0;
+    background-color: #fff;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: none;
+    min-width: 180px;
+    box-shadow: 0px 4px 8px rgba(0,0,0,0.1);
+    z-index: 1000;
+}
+
+
+.menu li:hover > ul {
+    display: block;
+}
+
+
+.menu li ul li {
+    border: 1px solid #eee;
+    width: 100%;
+}
+.central{
+    margin-top:90px;
+    margin-bottom: 5px;
+    width: 400px;
+    display:grid;
+    padding-left: 17px;
+    padding-top: 7px;
+    padding-right: 15px;
+    padding-bottom: 10px;
+    box-shadow: 2px 2px 15px 0px rgba(0,0,0,0.3);
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border-radius: 5%;
+    background-color: white;
+    border-radius: 2%;
+}
+.titulo{
+    text-align: center;
+    font-size: 23px;
+
+}
+.butao{
+    padding:10px;
+    background-color: darkblue;
+    font-weight: bold;
+    color:white;
+    border-radius: 3%;
+    font-size: 16px;
+    
+    
+}
+.label{
+    font-weight: bold;
+    font-size: 16px;
+}
+.caixa{
+
+    padding: 8px;
+}

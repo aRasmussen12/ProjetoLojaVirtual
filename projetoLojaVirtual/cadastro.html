@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastre Sua Conta</title>
+</head>
+<body>
+    <form action="cadastrar.php" method="POST">
+    <h1>Faça Seu Cadastro</h1>
+
+    <label>Nome:</label>
+    <input type="text" name="nome"><br><br>
+
+    <label>Login:</label>
+    <input type="text" name="login"><br><br>
+
+    <label>Senha:</label>
+    <input type="password" name="senha"><br><br>
+
+    <label>Confirmar:</label>
+    <input type="password" name="senha2"><br><br>
+
+    <label>E-Mail:</label>
+    <input type="email" name="email"><br><br>
+
+    <label>Celular:</label>
+    <input type="number" placeholder="(99) 99999-9999" name="celular"><br><br>
+
+    <input type="submit" value="Cadastrar" id="btn_cadastrar">
+    <input type="reset" value="Limpar" id="btn_limpar">
+    <input type="button" value="Retornar" id="btn_retornar" onClick="window.location.href='index.login.html'">
+    </form>
+
+</body>
+</html>
